@@ -1,0 +1,39 @@
+# Backend (Node.js + Express)
+/backend
+  /src
+    /models
+    /routes
+    /controllers
+    /middleware
+    app.js
+  .env.example
+  package.json
+  README.md
+
+# Frontend (React + TailwindCSS)
+/frontend
+  /src
+    /components
+    /pages
+    /hooks
+    /utils
+    App.js
+    index.js
+  tailwind.config.js
+  postcss.config.js
+  package.json
+  README.md
+
+# AI Microservice (Python)
+/ai_service
+  /src
+    main.py
+    scheduler.py
+    requirements.txt
+  Dockerfile
+  README.md
+
+# Root-level deployment configs
+/docker-compose.yml
+.gitignore
+README.md
